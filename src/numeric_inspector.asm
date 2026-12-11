@@ -36,6 +36,8 @@ section .text
     global main
 
 main:
+    mov rbp, rsp; for correct debugging
+    mov ebp, esp; for correct debugging
     ; ==========================================================
     ; Part B - Task 1 & 2: Load into registers and save to .bss
     ; ==========================================================
