@@ -87,8 +87,8 @@ x86-64 processors use **little-endian** order, which means the least significant
 
 ### SASM Verification Screenshots
 *(Replace these links with your actual screenshot filenames inside `docs/screenshots/`)*
-* ![SASM Registers](docs/screenshots/registers.png)
-* ![SASM Memory Watch](docs/screenshots/memory.png)
+* ![SASM Registers](docs/screenshots/registers.jpeg)
+* ![SASM Memory Watch](docs/screenshots/memory.jpeg)
 
 ---
 
